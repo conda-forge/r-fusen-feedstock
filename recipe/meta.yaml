@@ -3,7 +3,7 @@
 
 package:
   name: r-fusen
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3f8910f4c7ddbfb7e41daa6f949537227197099614b42567bb4deda20148ea4a
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
